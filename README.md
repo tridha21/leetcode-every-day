@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tridha21/leetcode-every-day/tree/master/0001-two-sum) |
 | [0054-spiral-matrix](https://github.com/tridha21/leetcode-every-day/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/tridha21/leetcode-every-day/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/tridha21/leetcode-every-day/tree/master/0209-minimum-size-subarray-sum) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tridha21/leetcode-every-day/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/tridha21/leetcode-every-day/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/tridha21/leetcode-every-day/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/tridha21/leetcode-every-day/tree/master/0142-linked-list-cycle-ii) |
